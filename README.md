@@ -26,7 +26,7 @@ MySQL: Verilerin güvenli ve düzenli saklandığı merkezi veritabanı.
 Responsive Tasarım: Modern, karanlık tema destekli ve kullanıcı dostu mobil arayüz.
 
 # 🚀 Kullanım
-Projeyi İndirin:[Tıklayın] https://github.com/nazaralt/HR-Mobil/tree/main
+Projeyi İndirin:[Tıklayın]( https://github.com/nazaralt/HR-Mobil/tree/main)
 
 VS Code ile Açın: İndirdiğiniz klasörü Visual Studio Code editöründe açın.
 
