@@ -82,7 +82,7 @@ Arayüz: Modern Glassmorphism tasarımı ve dinamik gradyanlar.
 Framework: Cross-platform destekli Flutter.
 Mimari: Temiz kod prensiplerine uygun servis tabanlı yapı (SalaryService) ve merkezi veri yönetimi (MockDb).
 
-# 📷 UYGULAMA ARAYÜZÜ
+# 📷 UYGULAMA ARAYÜZÜ(örnek birkaç tanesi)
 <img width="420" height="988" alt="Ekran görüntüsü 2026-01-08 183002" src="https://github.com/user-attachments/assets/cfe88556-390c-4052-b53d-c1e593f64377" />
 <img width="449" height="955" alt="Ekran görüntüsü 2026-01-08 183025" src="https://github.com/user-attachments/assets/0bf9ddae-b807-429d-80aa-17a093d8830f" />
 <img width="433" height="982" alt="Ekran görüntüsü 2026-01-08 183343" src="https://github.com/user-attachments/assets/6f75e078-487e-42ac-b6a4-1b86378f7b33" />
