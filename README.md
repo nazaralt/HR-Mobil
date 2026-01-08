@@ -81,3 +81,26 @@ Veri İzolasyonu: Personeller sadece kendi maaş ve izin verilerini görebilirke
 Arayüz: Modern Glassmorphism tasarımı ve dinamik gradyanlar.
 Framework: Cross-platform destekli Flutter.
 Mimari: Temiz kod prensiplerine uygun servis tabanlı yapı (SalaryService) ve merkezi veri yönetimi (MockDb).
+
+# 📷 UYGULAMA ARAYÜZÜ
+<img width="420" height="988" alt="Ekran görüntüsü 2026-01-08 183002" src="https://github.com/user-attachments/assets/cfe88556-390c-4052-b53d-c1e593f64377" />
+<img width="449" height="955" alt="Ekran görüntüsü 2026-01-08 183025" src="https://github.com/user-attachments/assets/0bf9ddae-b807-429d-80aa-17a093d8830f" />
+<img width="433" height="982" alt="Ekran görüntüsü 2026-01-08 183343" src="https://github.com/user-attachments/assets/6f75e078-487e-42ac-b6a4-1b86378f7b33" />
+<img width="447" height="980" alt="Ekran görüntüsü 2026-01-08 183041" src="https://github.com/user-attachments/assets/3b183375-4833-448d-a5be-e49147898d22" />
+<img width="419" height="921" alt="Ekran görüntüsü 2026-01-08 183433" src="https://github.com/user-attachments/assets/ac564fd9-cff0-4128-ad0c-8f81ef10f20a" />
+<img width="414" height="927" alt="Ekran görüntüsü 2026-01-08 183242" src="https://github.com/user-attachments/assets/96b5bdd6-a0f9-48ae-be0e-6108fd0220e0" />
+
+
+# 📞 İletişim
+Ad Soyad: Nazar Altuntaş
+
+Tel No: +90 532 476 05 24
+
+E-posta: mrsnazar999@gmail.com
+
+# ▶️ Youtube Video
+Youtube proje tanıtım videosunu izlemek için [Tıklayınız](https://youtu.be/gVcahd5w2ac)
+[ek video](https://youtu.be/H0Xal856_qM)
+
+
+
