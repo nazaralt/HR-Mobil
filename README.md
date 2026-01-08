@@ -36,3 +36,48 @@ Veritabanı Ayarları: Gerekli MySQL bağlantı ayarlarını DatabaseHelper.cs v
 
 Uygulamayı Çalıştırın: Emülatör veya gerçek cihaz üzerinden uygulamayı başlatarak giriş yapın.
 
+
+# 🎯 Projenin Temel Hedefleri
+
+🏢 Merkezi Yönetim: Personel, departman ve izin süreçlerini tek bir dijital ekosistemde toplamak.
+
+⚖️ Finansal Şeffaflık: Karmaşık maaş hesaplamalarını (vergi, SGK, mesai, kesintiler) hatasız ve şeffaf bir şekilde gerçekleştirmek.
+
+📈 Karar Destek Mekanizması: Gerçek zamanlı kasa özetleri ve bütçe aşım uyarıları ile yönetime stratejik veriler sunmak.
+
+🤝 Çalışan Bağlılığı: Personelin kendi bordrosuna ve izin süreçlerine erişimini sağlayarak güven ortamı oluşturmak.
+
+
+# 🛠️ Modüller ve Kullanım Amaçları
+
+👥 Personel ve Organizasyon Yönetimi
+
+Departman Yapılandırması: Şirketin departmanlarını oluşturma, çalışan sayılarını izleme ve hiyerarşiyi yönetme imkanı sunar.
+Dijital Personel Kartları: İletişim bilgileri, pozisyon ve departman verilerini içeren kapsamlı bir çalışan veritabanı sağlar.
+
+💰 Finans ve Bordro Modülü
+
+Dinamik Maaş Hesaplama: Brüt maaştan nete gidiş yolunda mesai ücreti, yan haklar, primler ve yasal kesintileri (SGK, Gelir Vergisi, BES) otomatik hesaplar.
+Kümülatif Vergi Takibi: Yıl içindeki vergi matrahını takip ederek yasal uyumluluğu korur.
+Banka Entegrasyon Hazırlığı: IBAN ve banka bilgilerini yöneterek ödeme listelerinin oluşturulmasını sağlar.
+
+📊 Kasa ve Bütçe Denetimi
+
+KPI İzleme: Toplam personel maliyeti ve vergi yükünü anlık kartlarla raporlar.
+Akıllı Bütçe Kontrolü: Belirlenen bütçe sınırı aşıldığında görsel uyarı mekanizmasını devreye sokar.
+Ödeme Takvimi: Maaş ve resmi ödemelere (SGK/Vergi) kalan günü takip eder.
+
+🗓️ İzin ve Zaman Yönetimi
+
+Onay İş Akışı: Personelden gelen taleplerin yönetici onayından geçmesini sağlayan hiyerarşik yapı sunar.
+Entegre Kesinti Sistemi: Onaylanan ücretsiz izinlerin maaş bordrosuna otomatik yansımasını sağlar.
+
+🛡️ Güvenlik ve Yetkilendirme
+
+Rol Bazlı Erişim (RBAC): Sistem, kullanıcıları HR (Yönetici) ve Employee (Personel) olarak ayırır.
+Veri İzolasyonu: Personeller sadece kendi maaş ve izin verilerini görebilirken, kasa ve tüm personel verileri sadece İK yetkililerine açıktır.
+
+🎨 Görsel Teknoloji Yığını
+Arayüz: Modern Glassmorphism tasarımı ve dinamik gradyanlar.
+Framework: Cross-platform destekli Flutter.
+Mimari: Temiz kod prensiplerine uygun servis tabanlı yapı (SalaryService) ve merkezi veri yönetimi (MockDb).
